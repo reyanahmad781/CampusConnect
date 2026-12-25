@@ -15,7 +15,7 @@ A College Management & Complaint Tracking System built to make campus problem re
 - SQLite
 
 ### Live Demo
-🌐 **[Visit CampusConnect](<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/32041f9a-e25e-452f-9e89-de9f27e7748c" />
+🌐 **[Visit CampusConnect](https://campus-connect-ten-gilt.vercel.app/)
 )**
 
 ### GitHub
