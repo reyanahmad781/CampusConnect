@@ -18,6 +18,7 @@ A College Management & Complaint Tracking System built to make campus problem re
 🌐 **[Visit CampusConnect](PASTE_YOUR_VERCEL_LINK_HERE)**
 
 ### GitHub
-💻 **[Source Code](PASTE_YOUR_GITHUB_LINK_HERE)**
+💻 **[Source Code](https://github.com/reyanahmad781/CampusConnect)**
+
 
 **Developed by Reyan Ahmad**
