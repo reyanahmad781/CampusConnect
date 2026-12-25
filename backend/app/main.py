@@ -9,11 +9,11 @@ Base.metadata.create_all(engine)
 
 app = FastAPI(title="CampusConnect API")
 
-# Allow Vercel frontend to communicate with Render backend
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://campus-connect-ten-gilt.vercel.app"
+        "https://campus-connect-ten-gilt.vercel.app",
+        "http://localhost:5173",
     ],
     allow_credentials=True,
     allow_methods=["*"],
